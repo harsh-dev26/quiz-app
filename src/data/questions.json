@@ -1,0 +1,17 @@
+[
+  {
+    "question": "What is the capital of France?",
+    "options": ["Berlin", "Madrid", "Paris", "Rome"],
+    "correct_answer": "Paris"
+  },
+  {
+    "question": "Which language runs in a web browser?",
+    "options": ["Python", "C", "Java", "JavaScript"],
+    "correct_answer": "JavaScript"
+  },
+  {
+    "question": "Who wrote 'Hamlet'?",
+    "options": ["Leo Tolstoy", "William Shakespeare", "Mark Twain", "Charles Dickens"],
+    "correct_answer": "William Shakespeare"
+  }
+]
