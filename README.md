@@ -44,7 +44,6 @@ react-quiz-app/
 │  └─ index.js
 ├─ package.json
 └─ README.md
-
 Technologies Used:
 - React.js
 - JavaScript (ES6+)
